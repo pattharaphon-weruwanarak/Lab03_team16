@@ -1,6 +1,3 @@
-def clean_text(text: str) -> str:
-    """Trim surrounding whitespace and collapse repeated whitespace."""
-    return " ".join(text.split())
-def clean_text(text: str) -> str:
-    """Trim surrounding whitespace and collapse repeated whitespace."""
-    return " ".join(text.split())
+def clean_text(text):
+    """ลบช่องว่างส่วนเกินในข้อความ เช่น "  hello   world  " -> "hello world" """
+    raise NotImplementedError
