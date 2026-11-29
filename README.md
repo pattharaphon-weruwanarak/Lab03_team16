@@ -1,19 +1,28 @@
 # Lab03_team16
 
-## `cleaner.py`
+## โมดูล
 
-### สมาชิก 3: pakinka69-dev
+### counter.py (สมาชิก 1)
+ยังไม่ได้เขียน
 
-ฟังก์ชัน `clean_text(text)` ตัดช่องว่างหน้า–หลัง และยุบช่องว่างซ้ำให้เหลือช่องเดียว
+### reverser.py (สมาชิก 2)
+ยังไม่ได้เขียน
 
-- `clean_text("  hello   world ")` → `"hello world"`
-- `clean_text("a  b ")` → `"a b"`
+### cleaner.py (สมาชิก 3)
+ยังไม่ได้เขียน
 
-## `reverser.py`
+### caser.py (สมาชิก 4)
+ยังไม่ได้เขียน
+
+## ผู้จัดทำ
+
+### สมาชิก 1
+ยังไม่ระบุ
 
 ### สมาชิก 2: 69114540402 woramet-duangjan
 
-ฟังก์ชัน `reverse_words(text)` กลับลำดับคำในข้อความ โดยคั่นคำในผลลัพธ์ด้วยช่องว่างหนึ่งตัว
+### สมาชิก 3
+ยังไม่ระบุ
 
-- `reverse_words("hello first year")` → `"year first hello"`
-- `reverse_words("a  b")` → `"b a"`
+### สมาชิก 4
+ยังไม่ระบุ
